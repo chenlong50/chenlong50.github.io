@@ -11,7 +11,7 @@ Hi! My name is **Long Chen (陈龙)**, currently a 2nd year Ph.D. Candidate at [
 
 My recent research focuses on **Efficient AI**, Inference Acceleration, and RSI4Infra, while my prior work explored **Robust Multimodal Learning** in Computer Vision.
 
-<strong><i>- E-mail: </i></strong>cllq12@163.com, longchen@mail.nankai.edu.cn
+<strong><i>- Email: </i></strong>cllq12@163.com, longchen@mail.nankai.edu.cn
 
 <strong><i>- Wechat:</i></strong> Clonger00
 
