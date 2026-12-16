@@ -7,13 +7,13 @@ redirect_from:
   - /about.html
 ---
 
-Hi! My name is **Long Chen (陈龙)**, currently a 1st year Ph.D. Candidate at [VCIP Lab & MCLab](https://mmcheng.net/), [Nankai University](https://www.nankai.edu.cn/). I am conducting research under the guidance of Prof. [Deng-Ping Fan (范登平)](https://dengpingfan.github.io/pages/People.html) and Prof. [Xiang Li (李翔)](https://implus.github.io/). Previously, I obtained my bachelor's degree and master's degree from [School of Computer Science and Information Engineering](https://ci.hfut.edu.cn/), [Hefei University of Technology](https://www.hfut.edu.cn/) in 2022 and 2025, respectively, under the guidance of Prof. [Rui Sun (孙锐)](http://faculty.hfut.edu.cn/sr1/zh_CN/index.htm).
+Hi! My name is **Long Chen (陈龙)**, currently a 2st year Ph.D. Candidate at [VCIP Lab & MCLab](https://mmcheng.net/), [Nankai University](https://www.nankai.edu.cn/). I am conducting research under the guidance of Prof. [Deng-Ping Fan (范登平)](https://dengpingfan.github.io/pages/People.html). I will be a visiting student at [MBZUAI](https://mbzuai.ac.ae/), where I will work under the supervision of Prof. [Fahad Khan](https://sites.google.com/view/fahadkhans/home) in the Computing & Mathematical Sciences Division. Previously, I obtained my bachelor's and master's degree from School of Computer Science and Information Engineering, [Hefei University of Technology](https://www.hfut.edu.cn/) in 2022 and 2025, respectively, under the guidance of Prof. [Rui Sun (孙锐)](http://faculty.hfut.edu.cn/sr1/zh_CN/index.htm).
 
-My research interests are Computer Vision and **Robust Multi-modal Learning**. Recently I have been focusing on **Efficient MLLMs**.
+My recent research focuses on **Efficient AI**, Inference Acceleration, and RSI4Infra, while my prior work explored **Robust Multimodal Learning** in Computer Vision.
+
+<strong><i>- E-amil: </i></strong>cllq12@163.com, longchen@mail.nankai.edu.cn
 
 <strong><i>- Wechat:</i></strong> Clonger00
-
-<strong><i>- E-amil: </i></strong>cllq12@163.com
 
 Please feel free to contact with me～
  
@@ -68,6 +68,7 @@ Please feel free to contact with me～
 
 🎓 Experience
 ---
+- <strong><i>2027.01 - now:</i></strong> Visiting Student in Computing & Mathematical Sciences Division, MBZUAI, UAE.
 - <strong><i>2025.09 - now:</i></strong> Ph.D. Candidate in College of Computer Science, Nankai University, China.
 - <strong><i>2022.09 - 2025.06:</i></strong> M.S. in School of Computer Science and Information Engineering, Hefei University of Technology, China.
 - <strong><i>2018.09 - 2022.06:</i></strong> B.S. in School of Computer Science and Information Engineering, Hefei University of Technology, China.
